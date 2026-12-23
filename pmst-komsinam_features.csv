@@ -1,0 +1,12 @@
+value_id,label,feature,unimorph,language_id
+excl,exclusive,clusivity,EXCL,komsinam
+incl,inclusive,clusivity,INCL,komsinam
+pl,plural,number,PL,komsinam
+sg,singular,number,SG,komsinam
+1,first person,person,1,komsinam
+2,second person,person,2,komsinam
+3,third person,person,3,komsinam
+aff,affirmative,polarity,POS,komsinam
+neg,negative,polarity,NEG,komsinam
+fut,future,tense_aspect,FUT,komsinam
+nfut,non-future,tense_aspect,,komsinam

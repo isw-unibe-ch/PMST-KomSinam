@@ -1,0 +1,201 @@
+form_id,lexeme,cell,source_form,orth_form,analysed_orth_form,phon_form,analysed_phon_form,variants_tag,analysis_tag,overabundance_tag,source,page,language_id
+komsinam001,no_stem,1.sg,kei,kei,kei,k ei,k ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam002,no_stem,1.pl.excl,keini,keini,kei+ni,k ei n i,k ei + n i,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam003,no_stem,1.pl.incl,eini,eini,ei+ni,ei n i,ei + n i,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam004,no_stem,2.sg,nang,nang,nang,n a ŋ,n a ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam005,no_stem,2.pl,nangni,nangni,nang+ni,n a ŋ n i,n a ŋ + n i,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam006,no_stem,3.sg,anmani,anmani,anma+ni,a n m a n i,a n m a + n i,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam007,no_stem,3.pl,ama,ama,ama,a m a,a m a,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam008,se,1.sg.fut.aff,ka-se-sik-eng,ka-Σ-sik-eng,ka+Σ+sik+eng,k a Σ s i k e ŋ,k a + Σ + s i k + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam009,se,1.pl.excl.fut.aff,ka-se-sik-ung,ka-Σ-sik-ung,ka+Σ+sik+ung,k a Σ s i k u ŋ,k a + Σ + s i k + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam010,se,1.pl.incl.fut.aff,ka-se-sik-me,ka-Σ-sik-me,ka+Σ+sik+me,k a Σ s i k m e,k a + Σ + s i k + m e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam011,hmu,1.sg.2.sg.fut.aff,ka-hmu-sik-che,ka-Σ-sik-che,ka+Σ+sik+che,k a Σ s i k tʃ e,k a + Σ + s i k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam012,hmu,1.sg.2.pl.fut.aff,ka-hmu-sik-chei,ka-Σ-sik-chei,ka+Σ+sik+ch+ei,k a Σ s i k tʃ ei,k a + Σ + s i k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam013,hmu,1.pl.excl.2.sg.fut.aff,kan-hmu-sik-che,kan-Σ-sik-che,ka+n+Σ+sik+che,k a n Σ s i k tʃ e,k a + n + Σ + s i k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam014,hmu,1.pl.excl.2.pl.fut.aff,kan-hmu-sik-chei,kan-Σ-sik-chei,ka+n+Σ+sik+ch+ei,k a n Σ s i k tʃ ei,k a + n + Σ + s i k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam015,hmu,1.sg.3.sg.fut.aff,ka-hmu-sik,ka-Σ-sik,ka+Σ+sik,k a Σ s i k,k a + Σ + s i k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam016,hmu,1.sg.3.pl.fut.aff,ka-hmu-sik-hei,ka-Σ-sik-hei,ka+Σ+sik+hei,k a Σ s i k h ei,k a + Σ + s i k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam017,hmu,1.pl.excl.3.sg.fut.aff,kan-hmu-sik,kan-Σ-sik,ka+n+Σ+sik,k a n Σ s i k,k a + n + Σ + s i k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam018,hmu,1.pl.incl.3.sg.fut.aff,ni-hmu-sik,ni-Σ-sik,ni+Σ+sik,n i Σ s i k,n i + Σ + s i k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam019,hmu,1.pl.excl.3.pl.fut.aff,kan-hmu-sik-hei,kan-Σ-sik-hei,ka+n+Σ+sik+hei,k a n Σ s i k h ei,k a + n + Σ + s i k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam020,hmu,1.pl.incl.3.pl.fut.aff,ni-hmu-sik-hei,ni-Σ-sik-hei,ni+Σ+sik+hei,n i Σ s i k h ei,n i + Σ + s i k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam021,se,2.sg.fut.aff,ka-se-sik-che,ka-Σ-sik-che,ka+Σ+sik+che,k a Σ s i k tʃ e,k a + Σ + s i k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam022,se,2.pl.fut.aff,ka-se-sik-chei,ka-Σ-sik-chei,ka+Σ+sik+ch+ei,k a Σ s i k tʃ ei,k a + Σ + s i k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam023,hmu,2.sg.1.sg.fut.aff,na-hmu-sik-eng,na-Σ-sik-eng,na+Σ+sik+eng,n a Σ s i k e ŋ,n a + Σ + s i k + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam024,hmu,2.sg.1.pl.excl.fut.aff,na-hmu-sik-ung,na-Σ-sik-ung,na+Σ+sik+ung,n a Σ s i k u ŋ,n a + Σ + s i k + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam025,hmu,2.pl.1.sg.fut.aff,nan-hmu-sik-eng,nan-Σ-sik-eng,na+n+Σ+sik+eng,n a n Σ s i k e ŋ,n a + n + Σ + s i k + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam026,hmu,2.pl.1.pl.excl.fut.aff,nan-hmu-sik-ung,nan-Σ-sik-ung,na+n+Σ+sik+ung,n a n Σ s i k u ŋ,n a + n + Σ + s i k + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam027,hmu,2.sg.3.sg.fut.aff,na-hmu-sik,na-Σ-sik,na+Σ+sik,n a Σ s i k,n a + Σ + s i k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam028,hmu,2.sg.3.pl.fut.aff,na-hmu-sik-hei,na-Σ-sik-hei,na+Σ+sik+hei,n a Σ s i k h ei,n a + Σ + s i k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam029,hmu,2.pl.3.sg.fut.aff,nan-hmu-sik,nan-Σ-sik,na+n+Σ+sik,n a n Σ s i k,n a + n + Σ + s i k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam030,hmu,2.pl.3.pl.fut.aff,nan-hmu-sik-hei,nan-Σ-sik-hei,na+n+Σ+sik+hei,n a n Σ s i k h ei,n a + n + Σ + s i k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam031,se,3.sg.fut.aff,ka-se-sik,ka-Σ-sik,ka+Σ+sik,k a Σ s i k,k a + Σ + s i k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam032,se,3.pl.fut.aff,ka-se-sik-hei,ka-Σ-sik-hei,ka+Σ+sik+hei,k a Σ s i k h ei,k a + Σ + s i k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam033,hmu,3.sg.1.sg.fut.aff,a-hmu-sik-eng,a-Σ-sik-eng,a+Σ+sik+eng,a Σ s i k e ŋ,a + Σ + s i k + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam034,hmu,3.sg.1.pl.excl.fut.aff,a-hmu-sik-ung,a-Σ-sik-ung,a+Σ+sik+ung,a Σ s i k u ŋ,a + Σ + s i k + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam035,hmu,3.sg.1.pl.incl.fut.aff,a-hmu-sik-me,a-Σ-sik-me,a+Σ+sik+me,a Σ s i k m e,a + Σ + s i k + m e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam036,hmu,3.pl.1.sg.fut.aff,an-hmu-sik-eng,an-Σ-sik-eng,a+n+Σ+sik+eng,a n Σ s i k e ŋ,a + n + Σ + s i k + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam037,hmu,3.pl.1.pl.excl.fut.aff,an-hmu-sik-ung,an-Σ-sik-ung,a+n+Σ+sik+ung,a n Σ s i k u ŋ,a + n + Σ + s i k + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam038,hmu,3.pl.1.pl.incl.fut.aff,an-hmu-sik-me,an-Σ-sik-me,a+n+Σ+sik+me,a n Σ s i k m e,a + n + Σ + s i k + m e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam039,hmu,3.sg.2.sg.fut.aff,a-hmu-sik-che,a-Σ-sik-che,a+Σ+sik+che,a Σ s i k tʃ e,a + Σ + s i k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam040,hmu,3.sg.2.pl.fut.aff,a-hmu-sik-chei,a-Σ-sik-chei,a+Σ+sik+ch+ei,a Σ s i k tʃ ei,a + Σ + s i k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam041,hmu,3.pl.2.sg.fut.aff,an-hmu-sik-che,an-Σ-sik-che,a+n+Σ+sik+che,a n Σ s i k tʃ e,a + n + Σ + s i k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam042,hmu,3.pl.2.pl.fut.aff,an-hmu-sik-chei,an-Σ-sik-chei,a+n+Σ+sik+ch+ei,a n Σ s i k tʃ ei,a + n + Σ + s i k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam043,hmu,3.sg.3.sg.fut.aff,a-hmu-sik,a-Σ-sik,a+Σ+sik,a Σ s i k,a + Σ + s i k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam044,hmu,3.sg.3.pl.fut.aff,a-hmu-sik-hei,a-Σ-sik-hei,a+Σ+sik+hei,a Σ s i k h ei,a + Σ + s i k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam045,hmu,3.sg.3.pl.fut.aff,a-hmu-sik,a-Σ-sik,a+Σ+sik,a Σ s i k,a + Σ + s i k,informal,,optional_plural,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam046,hmu,3.pl.3.sg.fut.aff,an-hmu-sik,an-Σ-sik,a+n+Σ+sik,a n Σ s i k,a + n + Σ + s i k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam047,hmu,3.pl.3.pl.fut.aff,an-hmu-sik-hei,an-Σ-sik-hei,a+n+Σ+sik+hei,a n Σ s i k h ei,a + n + Σ + s i k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam048,hmu,3.pl.3.pl.fut.aff,an-hmu-sik,an-Σ-sik,a+n+Σ+sik,a n Σ s i k,a + n + Σ + s i k,informal,,optional_plural,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam049,se,1.sg.fut.neg,se-mak-ning,Σ-mak-ning,Σ+mak+ning,Σ m a k n i ŋ,Σ + m a k + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam050,se,1.pl.excl.fut.neg,se-mak-nung,Σ-mak-nung,Σ+mak+nung,Σ m a k n u ŋ,Σ + m a k + n u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam051,se,1.pl.excl.fut.neg,se-mak-ning-ung,Σ-mak-ning-ung,Σ+mak+ning+ung,Σ m a k n i ŋ u ŋ,Σ + m a k + n i ŋ + u ŋ,dialect_var,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam052,se,1.pl.incl.fut.neg,se-mak-min,Σ-mak-min,Σ+mak+min,Σ m a k m i n,Σ + m a k + m i n,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam053,hmu,1.sg.2.sg.fut.neg,hmu-mak-che-ning,Σ-mak-che-ning,Σ+mak+che+ning,Σ m a k tʃ e n i ŋ,Σ + m a k + tʃ e + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam054,hmu,1.sg.2.pl.fut.neg,hmu-mak-chei-ning,Σ-mak-chei-ning,Σ+mak+ch+ei+ning,Σ m a k tʃ ei n i ŋ,Σ + m a k + tʃ + ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam055,hmu,1.sg.3.pl.fut.neg,hmu-mak-hei-ning,Σ-mak-hei-ning,Σ+mak+hei+ning,Σ m a k h ei n i ŋ,Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam056,hmu,1.pl.excl.2.sg.fut.neg,hmu-mak-che-nung,Σ-mak-che-nung,Σ+mak+che+nung,Σ m a k tʃ e n u ŋ,Σ + m a k + tʃ e + n u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam057,hmu,1.pl.excl.2.sg.fut.neg,hmu-mak-che-ning-ung,Σ-mak-che-ning-ung,Σ+mak+che+ning+ung,Σ m a k tʃ e n i ŋ u ŋ,Σ + m a k + tʃ e + n i ŋ + u ŋ,dialect_var,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam058,hmu,1.pl.excl.2.pl.fut.neg,hmu-mak-chei-nung,Σ-mak-chei-nung,Σ+mak+ch+ei+nung,Σ m a k tʃ ei n u ŋ,Σ + m a k + tʃ + ei + n u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam059,hmu,1.pl.excl.2.pl.fut.neg,hmu-mak-chei-ning-ung,Σ-mak-chei-ning-ung,Σ+mak+ch+ei+ning+ung,Σ m a k tʃ ei n i ŋ u ŋ,Σ + m a k + tʃ + ei + n i ŋ + u ŋ,dialect_var,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam060,hmu,1.sg.3.sg.fut.neg,hmu-mak-ning,Σ-mak-ning,Σ+mak+ning,Σ m a k n i ŋ,Σ + m a k + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam061,hmu,1.pl.excl.3.sg.fut.neg,hmu-mak-nung,Σ-mak-nung,Σ+mak+nung,Σ m a k n u ŋ,Σ + m a k + n u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam062,hmu,1.pl.excl.3.sg.fut.neg,hmu-mak-ning-ung,Σ-mak-ning-ung,Σ+mak+ning+ung,Σ m a k n i ŋ u ŋ,Σ + m a k + n i ŋ + u ŋ,dialect_var,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam063,hmu,1.pl.incl.3.sg.fut.neg,hmu-mak-min,Σ-mak-min,Σ+mak+min,Σ m a k m i n,Σ + m a k + m i n,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam064,hmu,1.pl.excl.3.pl.fut.neg,hmu-mak-hei-nung,Σ-mak-hei-nung,Σ+mak+hei+nung,Σ m a k h ei n u ŋ,Σ + m a k + h ei + n u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam065,hmu,1.pl.excl.3.pl.fut.neg,hmu-mak-hei-ning-ung,Σ-mak-hei-ning-ung,Σ+mak+hei+ning+ung,Σ m a k h ei n i ŋ u ŋ,Σ + m a k + h ei + n i ŋ + u ŋ,dialect_var,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam066,hmu,1.pl.incl.3.pl.fut.neg,hmu-mak-hei-min,Σ-mak-hei-min,Σ+mak+hei+min,Σ m a k h ei m i n,Σ + m a k + h ei + m i n,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam067,se,2.sg.fut.neg,se-mak-che-ning,Σ-mak-che-ning,Σ+mak+che+ning,Σ m a k tʃ e n i ŋ,Σ + m a k + tʃ e + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam068,se,2.pl.fut.neg,se-mak-chei-ning,Σ-mak-chei-ning,Σ+mak+ch+ei+ning,Σ m a k tʃ ei n i ŋ,Σ + m a k + tʃ + ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam069,hmu,2.sg.1.sg.fut.neg,a-hmu-mak-che-ning,a-Σ-mak-che-ning,a+Σ+mak+che+ning,a Σ m a k tʃ e n i ŋ,a + Σ + m a k + tʃ e + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam070,hmu,2.sg.1.sg.fut.neg,ei-hmu-mak-che-ning,ei-Σ-mak-che-ning,ei+Σ+mak+che+ning,ei Σ m a k tʃ e n i ŋ,ei + Σ + m a k + tʃ e + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam071,hmu,2.sg.1.pl.excl.fut.neg,a-hmu-mak-che-ning,a-Σ-mak-che-ning,a+Σ+mak+che+ning,a Σ m a k tʃ e n i ŋ,a + Σ + m a k + tʃ e + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam072,hmu,2.sg.1.pl.excl.fut.neg,ei-hmu-mak-che-ning,ei-Σ-mak-che-ning,ei+Σ+mak+che+ning,ei Σ m a k tʃ e n i ŋ,ei + Σ + m a k + tʃ e + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam073,hmu,2.pl.1.sg.fut.neg,a-hmu-mak-chei-ning,a-Σ-mak-chei-ning,a+Σ+mak+ch+ei+ning,a Σ m a k tʃ ei n i ŋ,a + Σ + m a k + tʃ + ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam074,hmu,2.pl.1.sg.fut.neg,ei-hmu-mak-chei-ning,ei-Σ-mak-chei-ning,ei+Σ+mak+ch+ei+ning,ei Σ m a k tʃ ei n i ŋ,ei + Σ + m a k + tʃ + ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam075,hmu,2.pl.1.pl.excl.fut.neg,a-hmu-mak-chei-ning,a-Σ-mak-chei-ning,a+Σ+mak+ch+ei+ning,a Σ m a k tʃ ei n i ŋ,a + Σ + m a k + tʃ + ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam076,hmu,2.pl.1.pl.excl.fut.neg,ei-hmu-mak-chei-ning,ei-Σ-mak-chei-ning,ei+Σ+mak+ch+ei+ning,ei Σ m a k tʃ ei n i ŋ,ei + Σ + m a k + tʃ + ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam077,hmu,2.sg.3.sg.fut.neg,hmu-mak-che-ning,Σ-mak-che-ning,Σ+mak+che+ning,Σ m a k tʃ e n i ŋ,Σ + m a k + tʃ e + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam078,hmu,2.sg.3.pl.fut.neg,hmu-mak-hei-che-ning,Σ-mak-hei-che-ning,Σ+mak+hei+che+ning,Σ m a k h ei tʃ e n i ŋ,Σ + m a k + h ei + tʃ e + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam079,hmu,2.sg.3.pl.fut.neg,hmu-mak-che-ning,Σ-mak-che-ning,Σ+mak+che+ning,Σ m a k tʃ e n i ŋ,Σ + m a k + tʃ e + n i ŋ,informal,,optional_plural,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam080,hmu,2.pl.3.sg.fut.neg,hmu-mak-chei-ning,Σ-mak-chei-ning,Σ+mak+ch+ei+ning,Σ m a k tʃ ei n i ŋ,Σ + m a k + tʃ + ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam081,hmu,2.pl.3.pl.fut.neg,hmu-mak-hei-chei-ning,Σ-mak-hei-chei-ning,Σ+mak+hei+ch+ei+ning,Σ m a k h ei tʃ ei n i ŋ,Σ + m a k + h ei + tʃ + ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam082,hmu,2.pl.3.pl.fut.neg,hmu-mak-chei-ning,Σ-mak-chei-ning,Σ+mak+ch+ei+ning,Σ m a k tʃ ei n i ŋ,Σ + m a k + tʃ + ei + n i ŋ,informal,,optional_plural,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam083,se,3.sg.fut.neg,se-mak-ning,Σ-mak-ning,Σ+mak+ning,Σ m a k n i ŋ,Σ + m a k + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam084,se,3.pl.fut.neg,se-mak-hei-ning,Σ-mak-hei-ning,Σ+mak+hei+ning,Σ m a k h ei n i ŋ,Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam085,hmu,3.sg.1.sg.fut.neg,a-hmu-mak-ning,a-Σ-mak-ning,a+Σ+mak+ning,a Σ m a k n i ŋ,a + Σ + m a k + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam086,hmu,3.sg.1.sg.fut.neg,ei-hmu-mak-ning,ei-Σ-mak-ning,ei+Σ+mak+ning,ei Σ m a k n i ŋ,ei + Σ + m a k + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam087,hmu,3.sg.1.pl.excl.fut.neg,a-hmu-mak-ning,a-Σ-mak-ning,a+Σ+mak+ning,a Σ m a k n i ŋ,a + Σ + m a k + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam088,hmu,3.sg.1.pl.excl.fut.neg,ei-hmu-mak-ning,ei-Σ-mak-ning,ei+Σ+mak+ning,ei Σ m a k n i ŋ,ei + Σ + m a k + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam089,hmu,3.sg.1.pl.incl.fut.neg,a-hmu-mak-ning,a-Σ-mak-ning,a+Σ+mak+ning,a Σ m a k n i ŋ,a + Σ + m a k + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam090,hmu,3.sg.1.pl.incl.fut.neg,ei-hmu-mak-ning,ei-Σ-mak-ning,ei+Σ+mak+ning,ei Σ m a k n i ŋ,ei + Σ + m a k + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam091,hmu,3.pl.1.sg.fut.neg,ei-hmu-mak-hei-ning,ei-Σ-mak-hei-ning,ei+Σ+mak+hei+ning,ei Σ m a k h ei n i ŋ,ei + Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam092,hmu,3.pl.1.sg.fut.neg,a-hmu-mak-hei-ning,a-Σ-mak-hei-ning,a+Σ+mak+hei+ning,a Σ m a k h ei n i ŋ,a + Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam093,hmu,3.pl.1.pl.excl.fut.neg,ei-hmu-mak-hei-ning,ei-Σ-mak-hei-ning,ei+Σ+mak+hei+ning,ei Σ m a k h ei n i ŋ,ei + Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam094,hmu,3.pl.1.pl.excl.fut.neg,a-hmu-mak-hei-ning,a-Σ-mak-hei-ning,a+Σ+mak+hei+ning,a Σ m a k h ei n i ŋ,a + Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam095,hmu,3.pl.1.pl.incl.fut.neg,ei-hmu-mak-hei-ning,ei-Σ-mak-hei-ning,ei+Σ+mak+hei+ning,ei Σ m a k h ei n i ŋ,ei + Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam096,hmu,3.pl.1.pl.incl.fut.neg,a-hmu-mak-hei-ning,a-Σ-mak-hei-ning,a+Σ+mak+hei+ning,a Σ m a k h ei n i ŋ,a + Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam097,hmu,3.sg.2.sg.fut.neg,hmu-mak-che-ning,Σ-mak-che-ning,Σ+mak+che+ning,Σ m a k tʃ e n i ŋ,Σ + m a k + tʃ e + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam098,hmu,3.sg.2.sg.fut.neg,hmu-mak-tin,Σ-mak-tin,Σ+mak+tin,Σ m a k t i n,Σ + m a k + t i n,dialect_var,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam099,hmu,3.sg.2.pl.fut.neg,hmu-mak-chei-ning,Σ-mak-chei-ning,Σ+mak+ch+ei+ning,Σ m a k tʃ ei n i ŋ,Σ + m a k + tʃ + ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam100,hmu,3.sg.2.pl.fut.neg,hmu-mak-tun,Σ-mak-tun,Σ+mak+tun,Σ m a k t u n,Σ + m a k + t u n,dialect_var,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam101,hmu,3.pl.2.sg.fut.neg,hmu-mak-hei-che-ning,Σ-mak-hei-che-ning,Σ+mak+hei+che+ning,Σ m a k h ei tʃ e n i ŋ,Σ + m a k + h ei + tʃ e + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam102,hmu,3.pl.2.sg.fut.neg,hmu-mak-hei-tin,Σ-mak-hei-tin,Σ+mak+hei+tin,Σ m a k h ei t i n,Σ + m a k + h ei + t i n,dialect_var,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam103,hmu,3.pl.2.pl.fut.neg,hmu-mak-hei-chei-ning,Σ-mak-hei-chei-ning,Σ+mak+hei+ch+ei+ning,Σ m a k h ei tʃ ei n i ŋ,Σ + m a k + h ei + tʃ + ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam104,hmu,3.pl.2.pl.fut.neg,hmu-mak-hei-tun,Σ-mak-hei-tun,Σ+mak+hei+tun,Σ m a k h ei t u n,Σ + m a k + h ei + t u n,dialect_var,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam105,hmu,3.sg.3.sg.fut.neg,hmu-mak-ning,Σ-mak-ning,Σ+mak+ning,Σ m a k n i ŋ,Σ + m a k + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam106,hmu,3.sg.3.pl.fut.neg,hmu-mak-hei-ning,Σ-mak-hei-ning,Σ+mak+hei+ning,Σ m a k h ei n i ŋ,Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam107,hmu,3.pl.3.sg.fut.neg,hmu-mak-hei-ning,Σ-mak-hei-ning,Σ+mak+hei+ning,Σ m a k h ei n i ŋ,Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam108,hmu,3.pl.3.pl.fut.neg,hmu-mak-hei-ning,Σ-mak-hei-ning,Σ+mak+hei+ning,Σ m a k h ei n i ŋ,Σ + m a k + h ei + n i ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam109,se,1.sg.nfut.aff,ka-se-eng,ka-Σ-eng,ka+Σ+eng,k a Σ e ŋ,k a + Σ + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam110,se,1.pl.excl.nfut.aff,ka-se-ung,ka-Σ-ung,ka+Σ+ung,k a Σ u ŋ,k a + Σ + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam111,se,1.pl.incl.nfut.aff,ka-se-me,ka-Σ-me,ka+Σ+me,k a Σ m e,k a + Σ + m e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam112,hmu,1.sg.2.sg.nfut.aff,ka-hmu-che,ka-Σ-che,ka+Σ+che,k a Σ tʃ e,k a + Σ + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam113,hmu,1.sg.2.pl.nfut.aff,ka-hmu-chei,ka-Σ-chei,ka+Σ+ch+ei,k a Σ tʃ ei,k a + Σ + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam114,hmu,1.pl.excl.2.sg.nfut.aff,kan-hmu-che,kan-Σ-che,ka+n+Σ+che,k a n Σ tʃ e,k a + n + Σ + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam115,hmu,1.pl.excl.2.pl.nfut.aff,kan-hmu-chei,kan-Σ-chei,ka+n+Σ+ch+ei,k a n Σ tʃ ei,k a + n + Σ + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam116,hmu,1.sg.3.sg.nfut.aff,ka-hmu,ka-Σ,ka+Σ,k a Σ,k a + Σ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam117,hmu,1.sg.3.pl.nfut.aff,ka-hmu-hei,ka-Σ-hei,ka+Σ+hei,k a Σ h ei,k a + Σ + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam118,hmu,1.sg.3.pl.nfut.aff,ka-hmu,ka-Σ,ka+Σ,k a Σ,k a + Σ,informal,,optional_plural,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam119,hmu,1.pl.excl.3.sg.nfut.aff,kan-hmu,kan-Σ,ka+n+Σ,k a n Σ,k a + n + Σ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam120,hmu,1.pl.incl.3.sg.nfut.aff,ni-hmu,ni-Σ,ni+Σ,n i Σ,n i + Σ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam121,hmu,1.pl.excl.3.pl.nfut.aff,kan-hmu-hei,kan-Σ-hei,ka+n+Σ+hei,k a n Σ h ei,k a + n + Σ + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam122,hmu,1.pl.incl.3.pl.nfut.aff,ni-hmu-hei,ni-Σ-hei,ni+Σ+hei,n i Σ h ei,n i + Σ + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam123,se,2.sg.nfut.aff,ka-se-che,ka-Σ-che,ka+Σ+che,k a Σ tʃ e,k a + Σ + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam124,se,2.pl.nfut.aff,ka-se-chei,ka-Σ-chei,ka+Σ+ch+ei,k a Σ tʃ ei,k a + Σ + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam125,hmu,2.sg.1.sg.nfut.aff,na-hmu-eng,na-Σ-eng,na+Σ+eng,n a Σ e ŋ,n a + Σ + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam126,hmu,2.sg.1.pl.excl.nfut.aff,na-hmu-ung,na-Σ-ung,na+Σ+ung,n a Σ u ŋ,n a + Σ + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam127,hmu,2.pl.1.sg.nfut.aff,nan-hmu-eng,nan-Σ-eng,na+n+Σ+eng,n a n Σ e ŋ,n a + n + Σ + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam128,hmu,2.pl.1.pl.excl.nfut.aff,nan-hmu-ung,nan-Σ-ung,na+n+Σ+ung,n a n Σ u ŋ,n a + n + Σ + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam129,hmu,2.sg.3.sg.nfut.aff,na-hmu,na-Σ,na+Σ,n a Σ,n a + Σ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam130,hmu,2.sg.3.pl.nfut.aff,na-hmu-hei,na-Σ-hei,na+Σ+hei,n a Σ h ei,n a + Σ + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam131,hmu,2.pl.3.sg.nfut.aff,nan-hmu,nan-Σ,na+n+Σ,n a n Σ,n a + n + Σ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam132,hmu,2.pl.3.pl.nfut.aff,nan-hmu-hei,nan-Σ-hei,na+n+Σ+hei,n a n Σ h ei,n a + n + Σ + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam133,se,3.sg.nfut.aff,ka-se,ka-Σ,ka+Σ,k a Σ,k a + Σ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam134,se,3.pl.nfut.aff,ka-se-hei,ka-Σ-hei,ka+Σ+hei,k a Σ h ei,k a + Σ + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam135,hmu,3.sg.1.sg.nfut.aff,a-hmu-eng,a-Σ-eng,a+Σ+eng,a Σ e ŋ,a + Σ + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam136,hmu,3.sg.1.pl.excl.nfut.aff,a-hmu-ung,a-Σ-ung,a+Σ+ung,a Σ u ŋ,a + Σ + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam137,hmu,3.sg.1.pl.incl.nfut.aff,a-hmu-me,a-Σ-me,a+Σ+me,a Σ m e,a + Σ + m e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam138,hmu,3.pl.1.sg.nfut.aff,an-hmu-eng,an-Σ-eng,a+n+Σ+eng,a n Σ e ŋ,a + n + Σ + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam139,hmu,3.pl.1.pl.excl.nfut.aff,an-hmu-ung,an-Σ-ung,a+n+Σ+ung,a n Σ u ŋ,a + n + Σ + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam140,hmu,3.pl.1.pl.incl.nfut.aff,an-hmu-me,an-Σ-me,a+n+Σ+me,a n Σ m e,a + n + Σ + m e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam141,hmu,3.sg.2.sg.nfut.aff,a-hmu-che,a-Σ-che,a+Σ+che,a Σ tʃ e,a + Σ + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam142,hmu,3.sg.2.pl.nfut.aff,a-hmu-chei,a-Σ-chei,a+Σ+ch+ei,a Σ tʃ ei,a + Σ + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam143,hmu,3.pl.2.sg.nfut.aff,an-hmu-che,an-Σ-che,a+n+Σ+che,a n Σ tʃ e,a + n + Σ + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam144,hmu,3.pl.2.pl.nfut.aff,an-hmu-chei,an-Σ-chei,a+n+Σ+ch+ei,a n Σ tʃ ei,a + n + Σ + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam145,hmu,3.sg.3.sg.nfut.aff,a-hmu,a-Σ,a+Σ,a Σ,a + Σ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam146,hmu,3.sg.3.pl.nfut.aff,a-hmu-hei,a-Σ-hei,a+Σ+hei,a Σ h ei,a + Σ + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam147,hmu,3.pl.3.sg.nfut.aff,an-hmu,an-Σ,a+n+Σ,a n Σ,a + n + Σ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam148,hmu,3.pl.3.pl.nfut.aff,an-hmu-hei,an-Σ-hei,a+n+Σ+hei,a n Σ h ei,a + n + Σ + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam149,hmu,3.pl.3.pl.nfut.aff,an-hmu,an-Σ,a+n+Σ,a n Σ,a + n + Σ,informal,,optional_plural,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam150,se,1.sg.nfut.neg,se-mak-eng,Σ-mak-eng,Σ+mak+eng,Σ m a k e ŋ,Σ + m a k + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam151,se,1.pl.excl.nfut.neg,se-mak-ung,Σ-mak-ung,Σ+mak+ung,Σ m a k u ŋ,Σ + m a k + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam152,se,1.pl.incl.nfut.neg,se-mak-me,Σ-mak-me,Σ+mak+me,Σ m a k m e,Σ + m a k + m e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam153,hmu,1.sg.2.sg.nfut.neg,hmu-mak-che-eng,Σ-mak-che-eng,Σ+mak+che+eng,Σ m a k tʃ e e ŋ,Σ + m a k + tʃ e + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam154,hmu,1.sg.2.sg.nfut.neg,hmu-mak-cheng,Σ-mak-cheng,Σ+mak+che+ng,Σ m a k tʃ e ŋ,Σ + m a k + tʃ e + ŋ,informal,fusion,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam155,hmu,1.sg.2.pl.nfut.neg,hmu-mak-chei-eng,Σ-mak-chei-eng,Σ+mak+ch+ei+eng,Σ m a k tʃ ei e ŋ,Σ + m a k + tʃ + ei + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam156,hmu,1.pl.excl.2.sg.nfut.neg,hmu-mak-che-ung,Σ-mak-che-ung,Σ+mak+che+ung,Σ m a k tʃ e u ŋ,Σ + m a k + tʃ e + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam157,hmu,1.pl.excl.2.pl.nfut.neg,hmu-mak-chei-ung,Σ-mak-chei-ung,Σ+mak+ch+ei+ung,Σ m a k tʃ ei u ŋ,Σ + m a k + tʃ + ei + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam158,hmu,1.sg.3.sg.nfut.neg,hmu-mak-eng,Σ-mak-eng,Σ+mak+eng,Σ m a k e ŋ,Σ + m a k + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam159,hmu,1.sg.3.pl.nfut.neg,hmu-mak-hei-eng,Σ-mak-hei-eng,Σ+mak+hei+eng,Σ m a k h ei e ŋ,Σ + m a k + h ei + e ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam160,hmu,1.pl.excl.3.sg.nfut.neg,hmu-mak-ung,Σ-mak-ung,Σ+mak+ung,Σ m a k u ŋ,Σ + m a k + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam161,hmu,1.pl.incl.3.sg.nfut.neg,hmu-mak-me,Σ-mak-me,Σ+mak+me,Σ m a k m e,Σ + m a k + m e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam162,hmu,1.pl.excl.3.pl.nfut.neg,hmu-mak-hei-ung,Σ-mak-hei-ung,Σ+mak+hei+ung,Σ m a k h ei u ŋ,Σ + m a k + h ei + u ŋ,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam163,hmu,1.pl.incl.3.pl.nfut.neg,hmu-mak-hei-me,Σ-mak-hei-me,Σ+mak+hei+me,Σ m a k h ei m e,Σ + m a k + h ei + m e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam164,se,2.sg.nfut.neg,se-mak-che,Σ-mak-che,Σ+mak+che,Σ m a k tʃ e,Σ + m a k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam165,se,2.pl.nfut.neg,se-mak-chei,Σ-mak-chei,Σ+mak+ch+ei,Σ m a k tʃ ei,Σ + m a k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam166,hmu,2.sg.1.sg.nfut.neg,a-hmu-mak-che,a-Σ-mak-che,a+Σ+mak+che,a Σ m a k tʃ e,a + Σ + m a k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam167,hmu,2.sg.1.sg.nfut.neg,ei-hmu-mak-che,ei-Σ-mak-che,ei+Σ+mak+che,ei Σ m a k tʃ e,ei + Σ + m a k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam168,hmu,2.sg.1.pl.excl.nfut.neg,a-hmu-mak-che,a-Σ-mak-che,a+Σ+mak+che,a Σ m a k tʃ e,a + Σ + m a k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam169,hmu,2.sg.1.pl.excl.nfut.neg,ei-hmu-mak-che,ei-Σ-mak-che,ei+Σ+mak+che,ei Σ m a k tʃ e,ei + Σ + m a k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam170,hmu,2.pl.1.sg.nfut.neg,a-hmu-mak-chei,a-Σ-mak-chei,a+Σ+mak+ch+ei,a Σ m a k tʃ ei,a + Σ + m a k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam171,hmu,2.pl.1.sg.nfut.neg,ei-hmu-mak-chei,ei-Σ-mak-chei,ei+Σ+mak+ch+ei,ei Σ m a k tʃ ei,ei + Σ + m a k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam172,hmu,2.pl.1.pl.excl.nfut.neg,ei-hmu-mak-chei,ei-Σ-mak-chei,ei+Σ+mak+ch+ei,ei Σ m a k tʃ ei,ei + Σ + m a k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam173,hmu,2.pl.1.pl.excl.nfut.neg,a-hmu-mak-chei,a-Σ-mak-chei,a+Σ+mak+ch+ei,a Σ m a k tʃ ei,a + Σ + m a k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam174,hmu,2.sg.3.sg.nfut.neg,hmu-mak-che,Σ-mak-che,Σ+mak+che,Σ m a k tʃ e,Σ + m a k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam175,hmu,2.sg.3.pl.nfut.neg,hmu-mak-hei-che,Σ-mak-hei-che,Σ+mak+hei+che,Σ m a k h ei tʃ e,Σ + m a k + h ei + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam176,hmu,2.pl.3.sg.nfut.neg,hmu-mak-chei,Σ-mak-chei,Σ+mak+ch+ei,Σ m a k tʃ ei,Σ + m a k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam177,hmu,2.pl.3.pl.nfut.neg,hmu-mak-hei-chei,Σ-mak-hei-chei,Σ+mak+hei+ch+ei,Σ m a k h ei tʃ ei,Σ + m a k + h ei + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam178,se,3.sg.nfut.neg,se-mak,Σ-mak,Σ+mak,Σ m a k,Σ + m a k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam179,se,3.pl.nfut.neg,se-mak-hei,Σ-mak-hei,Σ+mak+hei,Σ m a k h ei,Σ + m a k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam180,hmu,3.sg.1.sg.nfut.neg,a-hmu-mak,a-Σ-mak,a+Σ+mak,a Σ m a k,a + Σ + m a k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam181,hmu,3.sg.1.sg.nfut.neg,ei-hmu-mak,ei-Σ-mak,ei+Σ+mak,ei Σ m a k,ei + Σ + m a k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam182,hmu,3.sg.1.pl.excl.nfut.neg,a-hmu-mak,a-Σ-mak,a+Σ+mak,a Σ m a k,a + Σ + m a k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam183,hmu,3.sg.1.pl.excl.nfut.neg,ei-hmu-mak,ei-Σ-mak,ei+Σ+mak,ei Σ m a k,ei + Σ + m a k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam184,hmu,3.sg.1.pl.incl.nfut.neg,a-hmu-mak,a-Σ-mak,a+Σ+mak,a Σ m a k,a + Σ + m a k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam185,hmu,3.sg.1.pl.incl.nfut.neg,ei-hmu-mak,ei-Σ-mak,ei+Σ+mak,ei Σ m a k,ei + Σ + m a k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam186,hmu,3.pl.1.sg.nfut.neg,ei-hmu-mak-hei,ei-Σ-mak-hei,ei+Σ+mak+hei,ei Σ m a k h ei,ei + Σ + m a k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam187,hmu,3.pl.1.sg.nfut.neg,a-hmu-mak-hei,a-Σ-mak-hei,a+Σ+mak+hei,a Σ m a k h ei,a + Σ + m a k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam188,hmu,3.pl.1.pl.excl.nfut.neg,ei-hmu-mak-hei,ei-Σ-mak-hei,ei+Σ+mak+hei,ei Σ m a k h ei,ei + Σ + m a k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam189,hmu,3.pl.1.pl.excl.nfut.neg,a-hmu-mak-hei,a-Σ-mak-hei,a+Σ+mak+hei,a Σ m a k h ei,a + Σ + m a k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam190,hmu,3.pl.1.pl.incl.nfut.neg,a-hmu-mak-hei,a-Σ-mak-hei,a+Σ+mak+hei,a Σ m a k h ei,a + Σ + m a k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam191,hmu,3.pl.1.pl.incl.nfut.neg,ei-hmu-mak-hei,ei-Σ-mak-hei,ei+Σ+mak+hei,ei Σ m a k h ei,ei + Σ + m a k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam192,hmu,3.sg.2.sg.nfut.neg,hmu-mak-che,Σ-mak-che,Σ+mak+che,Σ m a k tʃ e,Σ + m a k + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam193,hmu,3.sg.2.pl.nfut.neg,hmu-mak-chei,Σ-mak-chei,Σ+mak+ch+ei,Σ m a k tʃ ei,Σ + m a k + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam194,hmu,3.pl.2.sg.nfut.neg,hmu-mak-hei-che,Σ-mak-hei-che,Σ+mak+hei+che,Σ m a k h ei tʃ e,Σ + m a k + h ei + tʃ e,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam195,hmu,3.pl.2.pl.nfut.neg,hmu-mak-hei-chei,Σ-mak-hei-chei,Σ+mak+hei+ch+ei,Σ m a k h ei tʃ ei,Σ + m a k + h ei + tʃ + ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam196,hmu,3.sg.3.sg.nfut.neg,hmu-mak,Σ-mak,Σ+mak,Σ m a k,Σ + m a k,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam197,hmu,3.sg.3.pl.nfut.neg,hmu-mak-hei,Σ-mak-hei,Σ+mak+hei,Σ m a k h ei,Σ + m a k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam198,hmu,3.sg.3.pl.nfut.neg,hmu-mak,Σ-mak,Σ+mak,Σ m a k,Σ + m a k,informal,,optional_plural,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam199,hmu,3.pl.3.sg.nfut.neg,hmu-mak-hei,Σ-mak-hei,Σ+mak+hei,Σ m a k h ei,Σ + m a k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam
+komsinam200,hmu,3.pl.3.pl.nfut.neg,hmu-mak-hei,Σ-mak-hei,Σ+mak+hei,Σ m a k h ei,Σ + m a k + h ei,unspecified,,,Kanshouwa2026SinamKom,nopage,komsinam

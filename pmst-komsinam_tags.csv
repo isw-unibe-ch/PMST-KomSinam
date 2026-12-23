@@ -1,0 +1,6 @@
+tag_id,tag_column_name,comment,language_id
+fusion,analysis_tag,form exhibits fusion (morphophonology) in (at least) one of the morphemes,komsinam
+optional_plural,overabundance_tag,form does not contain a marker for plural (that is there in other forms with the same scenario),komsinam
+dialect_var,variants_tag,form is from other dialect,komsinam
+informal,variants_tag,form is informal/colloquial,komsinam
+unspecified,variants_tag,form is not used in special contexts,komsinam
